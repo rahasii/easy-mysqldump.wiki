@@ -11,10 +11,10 @@ Welcome to the easy-mysqldump wiki!
 
 実行方法
 * すべてのテーブルのdumpを取る 
-$ php mysqldump.php all
+* * - $ php mysqldump.php all
 
 * 設定ファイルで指定した一部のテーブルのdumpを取る 
-$ php mysqldump.php partial [設定ファイルの名前]
+* *  $ php mysqldump.php partial [設定ファイルの名前]
 
 * 設定ファイルを作成する 
-$php partial.php [テーブル名をmysqlのlike検索するキーワード ex %m_%] [設定ファイルの名前]
+* *  $php partial.php [テーブル名をmysqlのlike検索するキーワード ex %m_%] [設定ファイルの名前]
